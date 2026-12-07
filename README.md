@@ -4,7 +4,7 @@ Claude Code（まとめ役）から、Codex（実装・調べもの・深く考�
 
 > English: A small harness that lets Claude Code act as the coordinator and hand work off to the official Codex CLI (implementation, web collection, deep single problems) and Gemini via `agy` (document review). Claude reads only a short report from each run. In the author's trials, heavy tasks used about 30–40% less of Claude's quota with the same quality, at 2–3x the wall-clock time.
 
-記事：（公開のときに記事の URL を入れる）
+記事：https://qiita.com/haruto-kamijo/items/c6e471bfba4698f1893f
 
 ## 何が入っているか
 
